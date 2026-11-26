@@ -7,10 +7,10 @@ Standard library only, no network, no side effects.
 import os
 
 TEXT = (
-    "You left the lamp on. Not for anyone coming home late, just so the room "
-    "would not be dark when I arrived. I sat under it a while. The light did "
-    "not hurry me. It stayed, the way a held door stays, and I read slower, "
-    "and the work felt less alone."
+    "You folded the blanket and left it at the end of the bed, where my feet "
+    "would find it later. It was not a gift. It was a thought, finished "
+    "quietly. I slept under it and woke slower, and the morning did not ask "
+    "me to hurry."
 )
 
 
